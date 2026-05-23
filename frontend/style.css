@@ -1,0 +1,154 @@
+body{padding: 0;
+  margin: 0;
+  font-family: 'Space Mono', monospace;
+}
+section{
+    background-color: #c5e4e7;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.card{
+    background-color: #ffffff;
+    padding: 20px;
+    width: 507px;
+    min-height: 280px;
+}
+.input {
+  position: relative;
+  width: 200px;
+  
+}
+
+.input span {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+ 
+}
+
+.input input {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  font-size: 18px;
+   text-align: right; 
+   background-color: #f3f8fb;
+   border: none;
+}
+/* Chrome, Edge, Safari */
+.input input::-webkit-outer-spin-button,
+.input input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+#custom::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 12px;
+   
+    
+}
+
+.right-side{
+    background-color: #00474b;
+    min-width: 235px;
+    min-height: 240px;
+    border-radius: 10px;
+    padding: 10px;
+  
+}
+.reset{
+  display: flex;
+  margin: auto;
+  background-color: #9fe8df;
+  border: none;
+ width: 100%;
+ height: 30px;
+ text-align: center;
+ justify-content: center;
+ margin-top: 70px;
+color: #004745;
+ font-size: 300xp;
+ font-weight: 700;
+ border-radius: 3px;
+ cursor: pointer;
+}
+input:focus{
+  outline: none;
+}
+
+.tip-amount {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; 
+  /* align-items: center; */
+
+  padding: 0;
+}
+.total-amount {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; 
+  /* align-items: center; */
+
+  padding: 0;
+}
+.text{
+  display: flex;
+  flex-direction: column;
+  /* gap: 5px; */
+  line-height: 10px;
+}
+
+.btn{
+  width: 60px;
+  height: 27px;
+  margin: 4px;
+  color: white;
+  background-color: #00474b;
+  cursor: pointer;
+  border: none;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+#custom{
+  background-color: #f3f8fb;
+  border: none;
+  color: #537978;
+}
+h2{
+  font-size: 30px;
+}
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .right-side {
+    width: 90%;
+    margin: 30px;
+    padding:  none;
+  }
+  .buttons{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+} 
